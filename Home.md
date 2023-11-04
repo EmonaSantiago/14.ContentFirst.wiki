@@ -7,6 +7,9 @@ Documenteer uit welke (mogelijke) pagina’s jouw opdracht bestaat en welke pagi
 Schets wireframes van de verschillende paginastructuren
 * [🔢Datamodel]()
 Schets het datamodel van de content.
-* [🗣Feedback]()
-Bespreek dit met een docent of medestudent
+* 🗣Feedback 
+
+### Feedback 
+De Feedback van de opdrachtgever MarkVos. Hij was erg positief dat wij op locatie aanwezig kunnen zijn. Over het ontwerp was hij ook positief, alleen wilde hij wat minder van die vakken. 
+
 
